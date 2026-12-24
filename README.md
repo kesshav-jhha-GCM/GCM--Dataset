@@ -1,5 +1,8 @@
 # Urban Risk Dataset & Risk Map Generator
 
+find the whole dataset here 
+https://drive.google.com/file/d/1XGHFbG5ReS7zQLXiB6rKopLGEdUJku-W/view?usp=sharing
+
 A complete, reproducible pipeline for generating UAV urban risk assessment datasets from satellite imagery and GIS data.
 
 This pipeline downloads Sentinel-2 satellite imagery and 18 GIS features for any location, builds interpretable risk components, and generates ground truth risk maps using a Tiny CNN.
